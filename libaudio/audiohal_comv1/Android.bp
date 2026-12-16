@@ -18,6 +18,7 @@ audio_cc_library_shared {
     name: "audio.primary.target_board_platform",
     relative_install_path: "hw",
     proprietary: true,
+    compile_multilib: "64",
 
     cflags: [
         "-Wno-unused-parameter",
